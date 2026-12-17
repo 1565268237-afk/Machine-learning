@@ -1,7 +1,7 @@
 # ============================================================================
 # Requirements for Machine Learning Project
 # Models: XGBoost, GBRT, RFR
-# Analysis: 
+# Analysis: permutation feature importance (PFI), individual conditional expectation (ICE) plots, ICE-derived three-dimensional interaction plots, conventional conformal prediction (CP) and distance-aware conformal prediction (DCP).
 # Molecular fingerprinter: ECFPExtended Connectivity Fingerprints (ECFP)
 # ============================================================================
 
@@ -9,20 +9,6 @@
 scikit-learn=1.9.1
 xgboost=1.7.6
 
-# ECFP Generation
-rdkit=2024.9.6
-
-# Interpretability Tools
-shap=0.46.0
-
 # Data Processing & Numerical Computing
 numpy=1.26.4
 pandas=2.2.3
-scipy=1.15.2
-
-# Visualization
-matplotlib=3.10.1
-seaborn=0.13.2
-
-# Progress Tracking & Utilities
-tqdm=4.67.1
